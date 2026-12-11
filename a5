@@ -129,3 +129,14 @@ public class Signin extends AppCompatActivity {
 
 
 
+
+
+
+
+<activity
+            android:name=".Singin"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+
